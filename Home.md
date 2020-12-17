@@ -1,6 +1,11 @@
 Welcome to the ParserLight wiki!
 
-**Table of Contents**
+# Table of Contents
 
-* Options
-* Output formats
+## Formats
+
+* [Clock](https://github.com/bpshop/ParserLight/wiki/Clock)
+* [Clock](https://github.com/bpshop/ParserLight/wiki/Clock)
+* [Clock](https://github.com/bpshop/ParserLight/wiki/Clock)
+* [Clock](https://github.com/bpshop/ParserLight/wiki/Clock)
+* [Clock](https://github.com/bpshop/ParserLight/wiki/Clock)
